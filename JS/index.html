@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Js practice</title>
+    <style>
+      .exchange{
+        display: flex ;
+      }
+    </style>
+</head>
+<body>
+    <h1>Currency Converter</h1>
+    <form>
+    <div class = "form-group">
+      <label for="firstname" class="form-label">Enter Amount</label>
+      <input class = "form-control" type="text" value="1" name="TxtFirstName" id="Firstname">
+    </div> <br>
+    <div class="exchange">
+    <p>From</p>
+      <div class="dropdown-menu-from" style="margin-right: 20px;">
+        <div class="dropdown-menu">
+
+          <img src="https://flagsapi.com/US/flat/64.png" alt=""> <br>
+          <select name="from" id="exampleFormControlSelect1">
+            <!-- <option value="USD">USD</option>
+              <option value="PK">PKR</option>
+              <option value="INR">INR</option>
+              <option value="AUD">AUD</option> -->
+              dynamically done by js
+            </select>
+          </div>
+      </div>
+      <i class="fa fa-exchange" style="margin-top: 3%;" aria-hidden="true"></i>
+      <p style="margin-left: 20px;">To</p>
+      <div class="dropdown-menu-to" >
+        <div class="dropdown-menu">
+          <img src="https://flagsapi.com/PK/flat/64.png" alt=""> <br>
+          <select name="to" id="exampleFormControlSelect1">
+            <!-- <option value="USD">USD</option>
+              <option value="PK" selected>PKR</option>
+              <option value="INR">INR</option>
+              <option value="AUD">AUD</option> -->
+              dynamically done by js
+              
+            </select>
+          </div>
+      </div>
+    </div>
+      <br>
+      <div class="msg">1USD=279.8</div>
+          <br>
+          <button>Get Exchange Rate</button>
+      </form>
+      <script src="Currency_Converter.js"></script>
+</body>
+</html>
